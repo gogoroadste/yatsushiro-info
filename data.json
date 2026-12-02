@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01T20:12:56.144Z",
-  "checked": "2026-12-01T20:12:56.144Z",
+  "updated": "2026-12-02T15:11:03.779Z",
+  "checked": "2026-12-02T15:11:03.779Z",
   "ok": true,
   "sources": {
     "city": {
       "ok": true,
-      "count": 137
+      "count": 135
     },
     "kinkyu": {
       "ok": true,
@@ -580,7 +580,7 @@
       "n": 326987
     },
     {
-      "t": "【熊本県弁護士会】熊本地震に関する無料電話相談・無料面談相談について",
+      "t": "【日弁連・熊本県弁護士会】熊本地震に関する無料電話相談・無料面談相談について",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00326808/index.html",
       "ex": "",
       "cat": "soudan",
@@ -1360,6 +1360,16 @@
       "n": 327422
     },
     {
+      "t": "【市内事業者・営業所向け】地震に伴う雇用状況および各種助成金活用状況調査のお願い",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327405/index.html",
+      "ex": "",
+      "cat": "okane",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 327405
+    },
+    {
       "t": "【令和8年熊本地震】企業版ふるさと納税による支援寄付金の受付について",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00326766/index.html",
       "ex": "",
@@ -1408,16 +1418,6 @@
       "pin": false,
       "src": "八代市",
       "n": 327099
-    },
-    {
-      "t": "八代市令和８年熊本地震ボランティア活動助成事業の募集について",
-      "u": "https://www.city.yatsushiro.lg.jp/kiji00327387/index.html",
-      "ex": "",
-      "cat": "volunteer",
-      "urgent": false,
-      "pin": false,
-      "src": "八代市",
-      "n": 327387
     },
     {
       "t": "八代市災害ボランティアセンターを開設します",
@@ -1628,26 +1628,6 @@
       "pin": false,
       "src": "八代市",
       "n": 327095
-    },
-    {
-      "t": "【公立中学３年生対象】【給付型奨学金】公益社団法人日本ユネスコ協会連盟「被災地の子どもに対する支援（奨学金支援）」の募集について",
-      "u": "https://www.city.yatsushiro.lg.jp/kiji00327183/index.html",
-      "ex": "",
-      "cat": "okane",
-      "urgent": false,
-      "pin": false,
-      "src": "八代市",
-      "n": 327183
-    },
-    {
-      "t": "公益財団法人子ども未来支援財団_2026年度子どもサポート基金のご案内",
-      "u": "https://www.city.yatsushiro.lg.jp/kiji00327170/index.html",
-      "ex": "",
-      "cat": "sonota",
-      "urgent": false,
-      "pin": false,
-      "src": "八代市",
-      "n": 327170
     },
     {
       "t": "商工政策課所管施設（勤労者向け施設）の臨時休館（利用停止）および今後の利用再開について",
