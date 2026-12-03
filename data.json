@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T16:14:20.934Z",
-  "checked": "2026-12-02T16:14:20.934Z",
+  "updated": "2026-12-03T17:16:10.703Z",
+  "checked": "2026-12-03T17:16:10.703Z",
   "ok": true,
   "sources": {
     "city": {
@@ -13,7 +13,7 @@
     },
     "shakyo": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "mod": {
       "ok": false,
@@ -490,16 +490,6 @@
       "pin": true
     },
     {
-      "t": "※災害ごみ仮置場の渋滞状況をリアルタイムで確認できるカメラについてはこちら",
-      "u": "https://www.city.yatsushiro.lg.jp/kiji00326970/index.html",
-      "ex": "",
-      "cat": "gomi",
-      "urgent": false,
-      "pin": false,
-      "src": "八代市",
-      "n": 326970
-    },
-    {
       "t": "小野市長から八代市にご支援いただいた全国の皆さまへのお礼のメッセージ",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00326891/index.html",
       "ex": "",
@@ -948,6 +938,16 @@
       "pin": false,
       "src": "八代市",
       "n": 324627
+    },
+    {
+      "t": "【災害ごみ仮置場】渋滞状況確認カメラの設置について",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00326970/index.html",
+      "ex": "",
+      "cat": "gomi",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 326970
     },
     {
       "t": "【重要】災害ごみ仮置場の受入れには10月1日以降 り災証明書等が必要になります",
@@ -1850,8 +1850,18 @@
       "n": 0
     },
     {
-      "t": "重要！災害ボランティア関係「個人ボランティア募集（第12弾）」開始",
+      "t": "重要！災害ボランティア関係「個人ボランティア募集（第13弾）」開始",
       "u": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_home.html",
+      "ex": "",
+      "cat": "volunteer",
+      "urgent": true,
+      "pin": false,
+      "src": "社協",
+      "n": 0
+    },
+    {
+      "t": "重要！災害ボランティアセンターの閉所日について",
+      "u": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_oshirase_12katudou_calendar.html",
       "ex": "",
       "cat": "volunteer",
       "urgent": true,
