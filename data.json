@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T22:30:32.476Z",
-  "checked": "2026-12-08T22:30:32.476Z",
+  "updated": "2026-12-09T01:46:17.321Z",
+  "checked": "2026-12-09T01:46:17.321Z",
   "ok": true,
   "sources": {
     "city": {
@@ -13,7 +13,7 @@
     },
     "shakyo": {
       "ok": true,
-      "count": 11
+      "count": 12
     },
     "mod": {
       "ok": false,
@@ -1845,6 +1845,16 @@
       "ex": "",
       "cat": "volunteer",
       "urgent": false,
+      "pin": false,
+      "src": "社協",
+      "n": 0
+    },
+    {
+      "t": "令和８年熊本地震 八代市地域支え合いセンター開設のお知らせ",
+      "u": "https://www.yatsushiro-shakyo.jp/oshirase_R8kumamotojishin_sasaeai.html",
+      "ex": "",
+      "cat": "hinan",
+      "urgent": true,
       "pin": false,
       "src": "社協",
       "n": 0
