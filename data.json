@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T21:57:42.287Z",
-  "checked": "2026-12-09T21:57:42.287Z",
+  "updated": "2026-12-10T04:43:08.968Z",
+  "checked": "2026-12-10T04:43:08.968Z",
   "ok": true,
   "sources": {
     "city": {
@@ -1850,20 +1850,20 @@
       "n": 0
     },
     {
-      "t": "令和８年熊本地震 八代市地域支え合いセンター開設のお知らせ",
-      "u": "https://www.yatsushiro-shakyo.jp/oshirase_R8kumamotojishin_sasaeai.html",
+      "t": "重要！災害ボランティア関係「個人ボランティア募集（第14弾）」開始",
+      "u": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_home.html",
       "ex": "",
-      "cat": "hinan",
+      "cat": "volunteer",
       "urgent": true,
       "pin": false,
       "src": "社協",
       "n": 0
     },
     {
-      "t": "重要！災害ボランティア関係「個人ボランティア募集（第13弾）」開始",
-      "u": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_home.html",
+      "t": "令和８年熊本地震 八代市地域支え合いセンター開設のお知らせ",
+      "u": "https://www.yatsushiro-shakyo.jp/oshirase_R8kumamotojishin_sasaeai.html",
       "ex": "",
-      "cat": "volunteer",
+      "cat": "hinan",
       "urgent": true,
       "pin": false,
       "src": "社協",
