@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-10T20:27:50.555Z",
-  "checked": "2026-12-10T20:27:50.555Z",
+  "updated": "2026-12-11T03:14:31.049Z",
+  "checked": "2026-12-11T03:14:31.049Z",
   "ok": true,
   "sources": {
     "city": {
       "ok": true,
-      "count": 135
+      "count": 131
     },
     "kinkyu": {
       "ok": true,
@@ -720,16 +720,6 @@
       "n": 327231
     },
     {
-      "t": "支援物資配布会の開催について",
-      "u": "https://www.city.yatsushiro.lg.jp/kiji00327455/index.html",
-      "ex": "",
-      "cat": "shien",
-      "urgent": true,
-      "pin": false,
-      "src": "八代市",
-      "n": 327455
-    },
-    {
       "t": "令和8年熊本地震における『り災証明書』の窓口申請について",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00326836/index.html",
       "ex": "",
@@ -880,6 +870,16 @@
       "n": 326862
     },
     {
+      "t": "令和8年熊本地震によるパスポート手数料の減免について",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00326852/index.html",
+      "ex": "",
+      "cat": "okane",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 326852
+    },
+    {
       "t": "保険証がなくても介護サービスを受けられます",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00326778/index.html",
       "ex": "",
@@ -938,16 +938,6 @@
       "pin": false,
       "src": "八代市",
       "n": 324627
-    },
-    {
-      "t": "【災害ごみ仮置場】渋滞状況確認カメラの設置について",
-      "u": "https://www.city.yatsushiro.lg.jp/kiji00326970/index.html",
-      "ex": "",
-      "cat": "gomi",
-      "urgent": false,
-      "pin": false,
-      "src": "八代市",
-      "n": 326970
     },
     {
       "t": "【重要】災害ごみ仮置場の受入れには10月1日以降 り災証明書等が必要になります",
@@ -1170,16 +1160,6 @@
       "n": 326900
     },
     {
-      "t": "屋根からの転落事故にご注意ください",
-      "u": "https://www.city.yatsushiro.lg.jp/kiji00327054/index.html",
-      "ex": "",
-      "cat": "sonota",
-      "urgent": false,
-      "pin": false,
-      "src": "八代市",
-      "n": 327054
-    },
-    {
       "t": "令和８年熊本地震で被災した家屋等の解体・撤去について（公費解体）",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00327083/index.html",
       "ex": "",
@@ -1400,16 +1380,6 @@
       "n": 326782
     },
     {
-      "t": "日本赤十字社の「令和８年熊本地震災害義援金」受付が始まりました",
-      "u": "https://www.city.yatsushiro.lg.jp/kiji00326872/index.html",
-      "ex": "",
-      "cat": "okane",
-      "urgent": false,
-      "pin": false,
-      "src": "八代市",
-      "n": 326872
-    },
-    {
       "t": "熊本地震で傷ついた「八代の宝」を未来へ 文化財復旧プロジェクト ～ふるさと納税型クラウドファンディングによる支援を受け付けています～",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00327099/index.html",
       "ex": "",
@@ -1498,16 +1468,6 @@
       "pin": false,
       "src": "八代市",
       "n": 326798
-    },
-    {
-      "t": "避難所・車中泊で健康に過ごすために",
-      "u": "https://www.city.yatsushiro.lg.jp/kiji00326796/index.html",
-      "ex": "",
-      "cat": "hinan",
-      "urgent": true,
-      "pin": false,
-      "src": "八代市",
-      "n": 326796
     },
     {
       "t": "【令和8年熊本地震】ホテル等への避難をご希望の方へ",
