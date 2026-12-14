@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-13T23:50:30.546Z",
-  "checked": "2026-12-13T23:50:30.546Z",
+  "updated": "2026-12-14T05:55:39.544Z",
+  "checked": "2026-12-14T05:55:39.544Z",
   "ok": true,
   "sources": {
     "city": {
       "ok": true,
-      "count": 131
+      "count": 133
     },
     "kinkyu": {
       "ok": true,
@@ -1040,7 +1040,7 @@
       "n": 327065
     },
     {
-      "t": "令和８年熊本地震で被災した井戸の応急修理について",
+      "t": "【被災者の方向け】令和８年熊本地震で被災した井戸の応急修理について",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00327047/index.html",
       "ex": "",
       "cat": "sumai",
@@ -1090,7 +1090,7 @@
       "n": 327180
     },
     {
-      "t": "水質検査に関する補助制度の改正について",
+      "t": "【熊本地震】水質検査に関する補助制度の改正について",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00327187/index.html",
       "ex": "",
       "cat": "okane",
@@ -1198,6 +1198,16 @@
       "pin": false,
       "src": "八代市",
       "n": 327392
+    },
+    {
+      "t": "令和8年熊本地震に係る建設型応急住宅の入居者5次募集について",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327522/index.html",
+      "ex": "",
+      "cat": "sumai",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 327522
     },
     {
       "t": "令和8年熊本地震に伴う八代市中小企業等利子補給補助金",
@@ -1588,6 +1598,16 @@
       "pin": false,
       "src": "八代市",
       "n": 327095
+    },
+    {
+      "t": "【令和8年熊本地震】被災・家計急変世帯を対象とした修学支援および奨学金等のご案内",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327519/index.html",
+      "ex": "",
+      "cat": "sonota",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 327519
     },
     {
       "t": "商工政策課所管施設（勤労者向け施設）の臨時休館（利用停止）および今後の利用再開について",
