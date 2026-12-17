@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-17T06:36:08.520Z",
-  "checked": "2026-12-17T06:36:08.520Z",
+  "updated": "2026-12-17T09:13:07.354Z",
+  "checked": "2026-12-17T09:13:07.354Z",
   "ok": true,
   "sources": {
     "city": {
       "ok": true,
-      "count": 136
+      "count": 138
     },
     "kinkyu": {
       "ok": true,
@@ -730,7 +730,7 @@
       "n": 327510
     },
     {
-      "t": "令和8年熊本地震における『り災証明書』の窓口申請について",
+      "t": "令和8年熊本地震における『り災証明書』の申請について",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00326836/index.html",
       "ex": "",
       "cat": "risai",
@@ -798,6 +798,16 @@
       "pin": false,
       "src": "八代市",
       "n": 327218
+    },
+    {
+      "t": "令和8年熊本地震に係る被災代替資産に対する固定資産税の特例",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00323867/index.html",
+      "ex": "",
+      "cat": "sonota",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 323867
     },
     {
       "t": "令和８年熊本地震により被災された方の国民健康保険税の減免",
@@ -1210,16 +1220,6 @@
       "n": 327179
     },
     {
-      "t": "令和8年熊本地震に係る建設型応急住宅の入居者4次募集について",
-      "u": "https://www.city.yatsushiro.lg.jp/kiji00327392/index.html",
-      "ex": "",
-      "cat": "sumai",
-      "urgent": false,
-      "pin": false,
-      "src": "八代市",
-      "n": 327392
-    },
-    {
       "t": "令和8年熊本地震に係る建設型応急住宅の入居者5次募集について",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00327522/index.html",
       "ex": "",
@@ -1228,6 +1228,16 @@
       "pin": false,
       "src": "八代市",
       "n": 327522
+    },
+    {
+      "t": "令和8年熊本地震に係る建設型応急住宅入居者の随時募集について",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327540/index.html",
+      "ex": "",
+      "cat": "sumai",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 327540
     },
     {
       "t": "令和8年熊本地震に伴う八代市中小企業等利子補給補助金",
@@ -1488,6 +1498,16 @@
       "pin": false,
       "src": "八代市",
       "n": 327440
+    },
+    {
+      "t": "令和８年熊本地震ボランティア活動助成事業に伴うクラウドファンディング型ふるさと納税の実施について",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327543/index.html",
+      "ex": "",
+      "cat": "okane",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 327543
     },
     {
       "t": "避難所開設状況",
