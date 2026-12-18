@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18T07:15:34.523Z",
-  "checked": "2026-12-18T07:15:34.523Z",
+  "updated": "2026-12-18T08:54:36.904Z",
+  "checked": "2026-12-18T08:54:36.904Z",
   "ok": true,
   "sources": {
     "city": {
       "ok": true,
-      "count": 138
+      "count": 139
     },
     "kinkyu": {
       "ok": true,
@@ -1508,6 +1508,16 @@
       "pin": false,
       "src": "八代市",
       "n": 327543
+    },
+    {
+      "t": "災害ボランティアセンターの支援依頼受付期限について",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327558/index.html",
+      "ex": "",
+      "cat": "volunteer",
+      "urgent": true,
+      "pin": false,
+      "src": "八代市",
+      "n": 327558
     },
     {
       "t": "避難所開設状況",
