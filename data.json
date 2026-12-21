@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21T02:50:07.119Z",
-  "checked": "2026-12-21T02:50:07.119Z",
+  "updated": "2026-12-21T09:41:58.943Z",
+  "checked": "2026-12-21T09:41:58.943Z",
   "ok": true,
   "sources": {
     "city": {
       "ok": true,
-      "count": 139
+      "count": 140
     },
     "kinkyu": {
       "ok": true,
@@ -13,7 +13,7 @@
     },
     "shakyo": {
       "ok": true,
-      "count": 12
+      "count": 13
     },
     "mod": {
       "ok": false,
@@ -1010,6 +1010,16 @@
       "n": 326979
     },
     {
+      "t": "配水管未整備地区における配水管の拡張について",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327537/index.html",
+      "ex": "",
+      "cat": "sonota",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 327537
+    },
+    {
       "t": "熊本地震で被災した井戸の原因調査（洗浄等）の申し込みについて",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00326949/index.html",
       "ex": "",
@@ -1885,6 +1895,16 @@
       "ex": "",
       "cat": "volunteer",
       "urgent": false,
+      "pin": false,
+      "src": "社協",
+      "n": 0
+    },
+    {
+      "t": "八代市災害ボランティアセンター臨時職員募集について",
+      "u": "https://www.yatsushiro-shakyo.jp/oshirase_VC_rinji_boshu.html",
+      "ex": "",
+      "cat": "volunteer",
+      "urgent": true,
       "pin": false,
       "src": "社協",
       "n": 0
