@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T07:53:15.659Z",
-  "checked": "2026-12-23T07:53:15.659Z",
+  "updated": "2026-12-23T07:57:35.642Z",
+  "checked": "2026-12-23T07:57:35.642Z",
   "ok": true,
   "sources": {
     "city": {
@@ -13,7 +13,7 @@
     },
     "shakyo": {
       "ok": true,
-      "count": 13
+      "count": 0
     },
     "mod": {
       "ok": false,
@@ -1888,136 +1888,6 @@
       "pin": false,
       "src": "八代市",
       "n": 327291
-    },
-    {
-      "t": "ボランティアセンター",
-      "u": "https://www.yatsushiro-shakyo.jp/volunteer.html",
-      "ex": "",
-      "cat": "volunteer",
-      "urgent": false,
-      "pin": false,
-      "src": "社協",
-      "n": 0
-    },
-    {
-      "t": "八代市災害ボランティアセンター臨時職員募集について",
-      "u": "https://www.yatsushiro-shakyo.jp/oshirase_VC_rinji_boshu.html",
-      "ex": "",
-      "cat": "volunteer",
-      "urgent": true,
-      "pin": false,
-      "src": "社協",
-      "n": 0
-    },
-    {
-      "t": "重要！災害ボランティア関係「年明けの災害ボランティアセンターの活動」について",
-      "u": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_home.html",
-      "ex": "",
-      "cat": "volunteer",
-      "urgent": true,
-      "pin": false,
-      "src": "社協",
-      "n": 0
-    },
-    {
-      "t": "令和８年熊本地震 八代市地域支え合いセンター開設のお知らせ",
-      "u": "https://www.yatsushiro-shakyo.jp/oshirase_R8kumamotojishin_sasaeai.html",
-      "ex": "",
-      "cat": "hinan",
-      "urgent": true,
-      "pin": false,
-      "src": "社協",
-      "n": 0
-    },
-    {
-      "t": "重要！災害ボランティアセンターの閉所日について",
-      "u": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_oshirase_12katudou_calendar.html",
-      "ex": "",
-      "cat": "volunteer",
-      "urgent": true,
-      "pin": false,
-      "src": "社協",
-      "n": 0
-    },
-    {
-      "t": "【熊本地震で被災された八代市の皆様へ】支援物資配付会のお知らせです",
-      "u": "https://www.yatsushiro-shakyo.jp/oshirase_bussi_haifukai.html",
-      "ex": "",
-      "cat": "shien",
-      "urgent": true,
-      "pin": false,
-      "src": "社協",
-      "n": 0
-    },
-    {
-      "t": "「令和8年熊本地震災害義援金」の受付期限が延長されました",
-      "u": "https://www.yatsushiro-shakyo.jp/oshirase_nisseki_R08kumamotojishin2.html",
-      "ex": "",
-      "cat": "okane",
-      "urgent": true,
-      "pin": false,
-      "src": "社協",
-      "n": 0
-    },
-    {
-      "t": "令和8年熊本地震による被災世帯に対する生活福祉資金（緊急小口資金）特例貸付について(受付期限10月30日(金)まで)",
-      "u": "https://www.yatsushiro-shakyo.jp/oshirase_fukushishikin.html",
-      "ex": "",
-      "cat": "okane",
-      "urgent": true,
-      "pin": false,
-      "src": "社協",
-      "n": 0
-    },
-    {
-      "t": "災害ボランティア関係「9/5（土）、9/6（日）ボランティア活動の中止」について",
-      "u": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_oshirase_ame_katudou_chushi.html",
-      "ex": "",
-      "cat": "volunteer",
-      "urgent": true,
-      "pin": false,
-      "src": "社協",
-      "n": 0
-    },
-    {
-      "t": "「令和８年８月千葉豪雨災害義援金」の受付が開始されました",
-      "u": "https://www.yatsushiro-shakyo.jp/oshirase_nisseki_2026chiba.html",
-      "ex": "",
-      "cat": "okane",
-      "urgent": false,
-      "pin": false,
-      "src": "社協",
-      "n": 0
-    },
-    {
-      "t": "「2026年コロンビア地震救援金」の受付が開始されました",
-      "u": "https://www.yatsushiro-shakyo.jp/oshirase_nisseki_2026colombia.html",
-      "ex": "",
-      "cat": "shien",
-      "urgent": false,
-      "pin": false,
-      "src": "社協",
-      "n": 0
-    },
-    {
-      "t": "災害ボランティアセンターのボランティア募集について",
-      "u": "https://www.yatsushiro-shakyo.jp/homepage_new/R08_saigai_vc_volunteer.html",
-      "ex": "",
-      "cat": "volunteer",
-      "urgent": true,
-      "pin": false,
-      "src": "社協",
-      "n": 0
-    },
-    {
-      "t": "「令和8年熊本地震災害義援金」の受付が開始されました",
-      "u": "https://www.yatsushiro-shakyo.jp/oshirase_nisseki_R08kumamotojishin.html",
-      "ex": "",
-      "cat": "okane",
-      "urgent": false,
-      "pin": false,
-      "src": "社協",
-      "n": 0
     },
     {
       "t": "令和８年熊本地震に係る災害派遣について（9.8）",
