@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-24T01:17:29.148Z",
-  "checked": "2026-12-24T01:17:29.148Z",
+  "updated": "2026-12-24T05:59:19.916Z",
+  "checked": "2026-12-24T05:59:19.916Z",
   "ok": true,
   "sources": {
     "city": {
       "ok": true,
-      "count": 140
+      "count": 145
     },
     "kinkyu": {
       "ok": true,
@@ -761,13 +761,13 @@
     },
     {
       "t": "【「り災証明書」に係る住家被害認定調査（２次調査）の申請受付について】",
-      "u": "https://www.city.yatsushiro.lg.jp/kiji00327117/index.html",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327123/index.html",
       "ex": "",
       "cat": "risai",
       "urgent": true,
       "pin": false,
       "src": "八代市",
-      "n": 327117
+      "n": 327123
     },
     {
       "t": "令和8年熊本地震による り災証明・被災証明の新規申請期限について",
@@ -778,6 +778,16 @@
       "pin": false,
       "src": "八代市",
       "n": 327314
+    },
+    {
+      "t": "住家被害認定調査（２次調査）の年末年始の申請受付について",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327586/index.html",
+      "ex": "",
+      "cat": "risai",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 327586
     },
     {
       "t": "令和８年熊本地震に係る「市・県民税（個人住民税）」の減免について",
@@ -950,6 +960,16 @@
       "n": 327023
     },
     {
+      "t": "令和8年熊本地震で被災された産婦さんの経済的負担を軽減し、安心して必要な産後ケアを利用できるよう、利用料を減免します。",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00316768/index.html",
+      "ex": "",
+      "cat": "okane",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 316768
+    },
+    {
       "t": "災害廃棄物仮置場の設置について",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00324627/index.html",
       "ex": "",
@@ -968,6 +988,16 @@
       "pin": false,
       "src": "八代市",
       "n": 324658
+    },
+    {
+      "t": "災害廃棄物仮置場の設置について（令和９年１月以降の災害ごみ受入れについて）",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327579/index.html",
+      "ex": "",
+      "cat": "gomi",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 327579
     },
     {
       "t": "給水所情報",
@@ -1018,6 +1048,16 @@
       "pin": false,
       "src": "八代市",
       "n": 327537
+    },
+    {
+      "t": "濁り水の発生について（代陽、太田郷校区）",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327597/index.html",
+      "ex": "",
+      "cat": "mizu",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 327597
     },
     {
       "t": "熊本地震で被災した井戸の原因調査（洗浄等）の申し込みについて",
@@ -1738,6 +1778,16 @@
       "pin": false,
       "src": "八代市",
       "n": 326816
+    },
+    {
+      "t": "黒渕河川自然公園の利用再開について",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327581/index.html",
+      "ex": "",
+      "cat": "shisetsu",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 327581
     },
     {
       "t": "外国人市民（がいこくじん しみん）のみなさんへ",
