@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-27T23:34:51.071Z",
-  "checked": "2026-12-27T23:34:51.071Z",
+  "updated": "2026-12-28T02:52:32.992Z",
+  "checked": "2026-12-28T02:52:32.992Z",
   "ok": true,
   "sources": {
     "city": {
       "ok": true,
-      "count": 145
+      "count": 148
     },
     "kinkyu": {
       "ok": true,
@@ -1050,10 +1050,10 @@
       "n": 327537
     },
     {
-      "t": "濁り水の発生について（代陽、太田郷校区）",
+      "t": "濁水解消について（代陽、太田郷校区）（12月27日更新）",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00327597/index.html",
       "ex": "",
-      "cat": "mizu",
+      "cat": "kodomo",
       "urgent": false,
       "pin": false,
       "src": "八代市",
@@ -1188,6 +1188,16 @@
       "pin": false,
       "src": "八代市",
       "n": 327497
+    },
+    {
+      "t": "【お知らせ】年末年始における給水支援について",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327593/index.html",
+      "ex": "",
+      "cat": "mizu",
+      "urgent": true,
+      "pin": false,
+      "src": "八代市",
+      "n": 327593
     },
     {
       "t": "令和８年熊本地震に係る賃貸型応急住宅（みなし仮設）のお知らせ",
@@ -1790,6 +1800,16 @@
       "n": 327581
     },
     {
+      "t": "令和８年熊本地震に係る本庁舎被害及び復旧に関しての資料を公表します",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327602/index.html",
+      "ex": "",
+      "cat": "soudan",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 327602
+    },
+    {
       "t": "外国人市民（がいこくじん しみん）のみなさんへ",
       "u": "https://www.city.yatsushiro.lg.jp/kiji00326780/index.html",
       "ex": "",
@@ -1928,6 +1948,16 @@
       "pin": false,
       "src": "八代市",
       "n": 327251
+    },
+    {
+      "t": "令和８年熊本地震 八代市復旧・復興プランについて",
+      "u": "https://www.city.yatsushiro.lg.jp/kiji00327580/index.html",
+      "ex": "",
+      "cat": "sonota",
+      "urgent": false,
+      "pin": false,
+      "src": "八代市",
+      "n": 327580
     },
     {
       "t": "これまでの災害対策本部会議資料はこちら",
